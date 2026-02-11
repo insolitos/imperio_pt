@@ -1,0 +1,1177 @@
+<!DOCTYPE html>
+<html lang="pt-PT">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>O Império Português: Seis Séculos de História</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Arial, Helvetica, sans-serif;
+            line-height: 1.6;
+            color: #333;
+            background: #f5f5f5;
+        }
+
+        .header {
+            background: linear-gradient(135deg, #8B0000, #B22222);
+            color: white;
+            padding: 2rem;
+            text-align: center;
+        }
+
+        .header h1 {
+            font-size: 2rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .nav {
+            background: white;
+            padding: 1rem;
+            position: sticky;
+            top: 0;
+            z-index: 100;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+            text-align: center;
+        }
+
+        .nav a {
+            display: inline-block;
+            background: #8B0000;
+            color: white;
+            padding: 0.75rem 1.5rem;
+            margin: 0.25rem;
+            text-decoration: none;
+            border-radius: 5px;
+            font-weight: bold;
+        }
+
+        .nav a:hover {
+            background: #A52A2A;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 2rem auto;
+            padding: 0 1rem;
+        }
+
+        .card {
+            background: white;
+            border-radius: 10px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+
+        .card h2 {
+            color: #8B0000;
+            margin-bottom: 1rem;
+            font-size: 1.8rem;
+            border-bottom: 3px solid #FFD700;
+            padding-bottom: 0.5rem;
+        }
+
+        .card h3 {
+            color: #2C5F2D;
+            margin-top: 1.5rem;
+            margin-bottom: 0.75rem;
+            font-size: 1.4rem;
+        }
+
+        .card h4 {
+            color: #8B0000;
+            margin-top: 1rem;
+            margin-bottom: 0.5rem;
+        }
+
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 1.5rem;
+            margin: 1.5rem 0;
+        }
+
+        .colony-card {
+            background: #f9f9f9;
+            border-left: 4px solid #8B0000;
+            padding: 1.5rem;
+            border-radius: 5px;
+        }
+
+        .colony-card h3 {
+            color: #8B0000;
+            margin-top: 0;
+            font-size: 1.3rem;
+        }
+
+        .info-box {
+            background: #e8f4f8;
+            border-left: 4px solid #0288d1;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            border-radius: 3px;
+        }
+
+        .warning-box {
+            background: #fff3e0;
+            border-left: 4px solid #ff9800;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            border-radius: 3px;
+        }
+
+        .success-box {
+            background: #e8f5e9;
+            border-left: 4px solid #4caf50;
+            padding: 1rem 1.5rem;
+            margin: 1rem 0;
+            border-radius: 3px;
+        }
+
+        .quote {
+            background: #f5f5f5;
+            border-left: 4px solid #FFD700;
+            padding: 1.5rem;
+            margin: 1.5rem 0;
+            font-style: italic;
+        }
+
+        .battle-section {
+            background: linear-gradient(135deg, #f0f4f8, #e6ecf0);
+            border-left: 5px solid #8B0000;
+            padding: 2rem;
+            margin: 2rem 0;
+            border-radius: 5px;
+        }
+
+        .stat-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+            gap: 1rem;
+            margin: 1.5rem 0;
+        }
+
+        .stat-box {
+            background: white;
+            padding: 1.5rem;
+            border-radius: 8px;
+            text-align: center;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        .stat-box h4 {
+            color: #8B0000;
+            font-size: 1rem;
+            margin: 0 0 0.5rem 0;
+        }
+
+        .stat-value {
+            font-size: 2.5rem;
+            font-weight: bold;
+            color: #2C5F2D;
+            display: block;
+            margin: 0.5rem 0;
+        }
+
+        table {
+            width: 100%;
+            border-collapse: collapse;
+            margin: 1.5rem 0;
+            background: white;
+            box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+        }
+
+        th, td {
+            padding: 1rem;
+            text-align: left;
+            border-bottom: 1px solid #e0e0e0;
+        }
+
+        th {
+            background: #8B0000;
+            color: white;
+            font-weight: 600;
+        }
+
+        tr:hover {
+            background: #f5f5f5;
+        }
+
+        ul {
+            margin: 1rem 0 1rem 2rem;
+        }
+
+        li {
+            margin: 0.5rem 0;
+        }
+
+        strong {
+            color: #8B0000;
+        }
+
+        .highlight {
+            background: #FFD700;
+            padding: 0 0.3rem;
+            font-weight: bold;
+        }
+
+        .timeline {
+            position: relative;
+            padding-left: 2rem;
+            margin: 2rem 0;
+        }
+
+        .timeline::before {
+            content: '';
+            position: absolute;
+            left: 0;
+            top: 0;
+            bottom: 0;
+            width: 4px;
+            background: #FFD700;
+        }
+
+        .timeline-item {
+            position: relative;
+            margin-bottom: 2rem;
+            padding-left: 2rem;
+        }
+
+        .timeline-item::before {
+            content: '';
+            position: absolute;
+            left: -0.65rem;
+            top: 0.25rem;
+            width: 1rem;
+            height: 1rem;
+            border-radius: 50%;
+            background: #8B0000;
+            border: 3px solid #FFD700;
+        }
+
+        .timeline-item h4 {
+            color: #8B0000;
+            font-size: 1.1rem;
+            margin: 0 0 0.5rem 0;
+        }
+
+        details {
+            background: white;
+            margin: 0.5rem 0;
+            border-radius: 5px;
+            border: 1px solid #e0e0e0;
+        }
+
+        summary {
+            background: #8B0000;
+            color: white;
+            padding: 1rem 1.5rem;
+            cursor: pointer;
+            font-weight: bold;
+            border-radius: 5px;
+            user-select: none;
+        }
+
+        summary:hover {
+            background: #A52A2A;
+        }
+
+        details[open] summary {
+            border-radius: 5px 5px 0 0;
+        }
+
+        details .content {
+            padding: 1.5rem;
+            background: #f9f9f9;
+        }
+
+        footer {
+            background: #333;
+            color: white;
+            text-align: center;
+            padding: 2rem;
+            margin-top: 3rem;
+        }
+
+        @media (max-width: 768px) {
+            .header h1 {
+                font-size: 1.5rem;
+            }
+
+            .nav a {
+                display: block;
+                margin: 0.5rem 0;
+            }
+
+            .grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="header">
+        <h1>⚓ O Império Português ⚓</h1>
+        <p>Seis Séculos de História Global (1415-1999)</p>
+    </div>
+
+    <div class="nav">
+        <a href="#intro">Introdução</a>
+        <a href="#timeline">Cronologia</a>
+        <a href="#diu">Batalha de Diu</a>
+        <a href="#colonies">Colónias</a>
+        <a href="#trade">Rotas Comerciais</a>
+        <a href="#legacy">Legado</a>
+    </div>
+
+    <div class="container">
+        <!-- INTRODUÇÃO -->
+        <div id="intro" class="card">
+            <h2>O Primeiro Império Verdadeiramente Global</h2>
+            <p>O <span class="highlight">Império Português</span> distinguiu-se como o mais duradouro dos impérios coloniais europeus, abrangendo <strong>584 anos de existência</strong> desde a conquista de Ceuta em 1415 até à devolução de Macau à China em 1999.</p>
+
+            <div class="success-box">
+                <strong>🌍 Dimensão Global:</strong> Este império pioneiro estendeu-se por quatro continentes, influenciando territórios que hoje constituem 53 países diferentes.
+            </div>
+
+            <h3>Características Únicas</h3>
+            <ul>
+                <li><strong>Longevidade excecional:</strong> Quase 6 séculos de presença global</li>
+                <li><strong>Alcance geográfico:</strong> Presenças em África, América, Ásia e Oceania</li>
+                <li><strong>Impacto cultural:</strong> Língua portuguesa falada por 280 milhões de pessoas</li>
+                <li><strong>Pioneirismo náutico:</strong> Primeiras rotas marítimas para a Índia e além</li>
+                <li><strong>Legado arquitectónico:</strong> Património mundial da UNESCO em várias ex-colónias</li>
+            </ul>
+
+            <h3>As Nove Principais Ex-Colónias Portuguesas</h3>
+            <div class="grid">
+                <div class="colony-card">
+                    <h3>🇧🇷 Brasil</h3>
+                    <p><strong>1500-1822 (322 anos)</strong></p>
+                    <p>A joia da coroa portuguesa. Ouro, açúcar e café. Única colónia a tornar-se capital do império (1808-1821).</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🇦🇴 Angola</h3>
+                    <p><strong>1571-1975 (404 anos)</strong></p>
+                    <p>Portal atlântico. Diamantes, petróleo e comércio de escravos para o Brasil.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🇲🇿 Moçambique</h3>
+                    <p><strong>1498-1975 (477 anos)</strong></p>
+                    <p>Porta do Índico. Escala obrigatória na Carreira da Índia. Ouro e marfim.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🇨🇻 Cabo Verde</h3>
+                    <p><strong>1462-1975 (513 anos)</strong></p>
+                    <p>Base estratégica atlântica. Descoberto desabitado. Sal e comércio.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🇬🇼 Guiné-Bissau</h3>
+                    <p><strong>1446-1974 (528 anos)</strong></p>
+                    <p>🏆 Colonização mais longa! Primeira fronteira africana. Pimenta-da-guiné.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🇸🇹 São Tomé e Príncipe</h3>
+                    <p><strong>1486-1975 (489 anos)</strong></p>
+                    <p>Laboratório tropical. Maior produtor mundial de cacau em 1900!</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🇹🇱 Timor-Leste</h3>
+                    <p><strong>1515-1975 (460 anos)</strong></p>
+                    <p>Extremo oriente. Café revolucionário. O "Híbrido de Timor" mudou a cafeicultura mundial.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🇮🇳 Estado da Índia</h3>
+                    <p><strong>1510-1961 (451 anos)</strong></p>
+                    <p>Capital do oriente. Goa, Damão e Diu. Centro do comércio de especiarias.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🇲🇴 Macau</h3>
+                    <p><strong>1557-1999 (442 anos)</strong></p>
+                    <p>🏆 Última joia! Ponte entre China, Japão e Europa. Sedas e prata.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- CRONOLOGIA -->
+        <div id="timeline" class="card">
+            <h2>📅 Cronologia dos Descobrimentos Portugueses</h2>
+
+            <div class="timeline">
+                <div class="timeline-item">
+                    <h4>1415 - Conquista de Ceuta</h4>
+                    <p>Início oficial do império português. A conquista desta cidade marroquina marca o começo da expansão ultramarina.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1419-1462 - Arquipélagos Atlânticos</h4>
+                    <p>Madeira (1419), Açores (1427) e Cabo Verde (1462) tornam-se bases estratégicas.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1488 - Cabo da Boa Esperança</h4>
+                    <p>Bartolomeu Dias prova que é possível chegar ao Índico pelo Atlântico.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1498 - Vasco da Gama chega à Índia</h4>
+                    <p>Descobrimento do caminho marítimo para a Índia. Início do controlo português das especiarias.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1500 - Descobrimento do Brasil</h4>
+                    <p>Pedro Álvares Cabral chega ao Brasil, que se tornaria a colónia mais valiosa.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1509 - Batalha de Diu ⚔️</h4>
+                    <p><strong class="highlight">Vitória decisiva</strong> que garantiu o domínio português no Oceano Índico por mais de um século!</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1510 - Conquista de Goa</h4>
+                    <p>Afonso de Albuquerque conquista Goa, capital do Estado Português da Índia.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1511 - Conquista de Malaca</h4>
+                    <p>Controlo do estreito estratégico que liga Índico ao Pacífico.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1557 - Estabelecimento em Macau</h4>
+                    <p>Portugal obtém permissão para entreposto permanente em Macau.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1822 - Independência do Brasil</h4>
+                    <p>A maior e mais valiosa colónia portuguesa torna-se independente.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1974-1975 - Independência das Colónias Africanas</h4>
+                    <p>Após a Revolução dos Cravos, cinco territórios africanos tornam-se independentes.</p>
+                </div>
+
+                <div class="timeline-item">
+                    <h4>1999 - Devolução de Macau</h4>
+                    <p>Fim oficial do império português após 584 anos de história.</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- BATALHA DE DIU -->
+        <div id="diu" class="card">
+            <h2>⚔️ A Batalha de Diu (3 de Fevereiro de 1509)</h2>
+            <p style="font-size: 1.2rem; font-weight: bold;" class="highlight">A Vitória que Garantiu um Século de Domínio Português no Índico</p>
+
+            <div class="battle-section">
+                <h3>Contexto Histórico</h3>
+                <p>A batalha naval de Diu foi um confronto épico entre a armada portuguesa, comandada pelo vice-rei <strong>D. Francisco de Almeida</strong>, e uma coligação formada pelo Sultanato Mameluco do Egipto, Império Otomano, Samorim de Calecute e Sultão de Guzerate, com apoio técnico da República de Veneza.</p>
+
+                <div class="warning-box">
+                    <strong>⚠️ A Ameaça:</strong> A presença portuguesa no Índico ameaçava o lucrativo comércio de especiarias controlado por mercadores muçulmanos e venezianos.
+                </div>
+
+                <h3>A Vingança de um Pai</h3>
+                <p>Em 1508, na Batalha de Chaul, D. Lourenço de Almeida, filho do vice-rei, foi morto em combate. D. Francisco retirou-se devastado durante três dias.</p>
+
+                <div class="quote">
+                    "Quem o frango comeu, há-de comer o galo ou pagá-lo."
+                    <br><em>— D. Francisco de Almeida</em>
+                </div>
+            </div>
+
+            <h3>Forças em Confronto</h3>
+            <div class="stat-grid">
+                <div class="stat-box">
+                    <h4>🇵🇹 Navios Portugueses</h4>
+                    <span class="stat-value">18</span>
+                    <p>5 naus grandes, 4 naus pequenas, 4 caravelas redondas, 2 caravelas latinas, 2 galés, 1 bergantim</p>
+                </div>
+
+                <div class="stat-box">
+                    <h4>⚔️ Soldados Portugueses</h4>
+                    <span class="stat-value">1.500</span>
+                    <p>+ 400 naires de Cochim</p>
+                </div>
+
+                <div class="stat-box">
+                    <h4>☪️ Navios Muçulmanos</h4>
+                    <span class="stat-value">120+</span>
+                    <p>6 naus grandes, 6 galés turcas, 30 fustas de Diu, 70-200 fustas de Calecute</p>
+                </div>
+
+                <div class="stat-box">
+                    <h4>⚔️ Soldados Muçulmanos</h4>
+                    <span class="stat-value">4.000+</span>
+                    <p>Mamelucos, turcos, núbios, etíopes e guzerates</p>
+                </div>
+            </div>
+
+            <div class="info-box">
+                <strong>💡 Vantagem Tecnológica:</strong> Apesar da inferioridade numérica brutal (1:6 em navios), os portugueses possuíam artilharia superior, navios mais robustos e soldados melhor treinados.
+            </div>
+
+            <h3>O Desenrolar da Batalha</h3>
+
+            <details>
+                <summary>2 de Fevereiro: A Aproximação</summary>
+                <div class="content">
+                    <p>A armada portuguesa chega à barra de Diu. Os muçulmanos tentam assediar os navios portugueses antes que recuperem da viagem, mas recuam ao cair da noite.</p>
+                    <p><strong>Estratégia Portuguesa:</strong> D. Francisco divide as forças em quatro grupos: abordagem das naus mamelucas, ataque às galés pelo flanco, bombardeio e a nau capitânia (Flor de la Mar) para dirigir a batalha.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>3 de Fevereiro, 11h: Início do Combate</summary>
+                <div class="content">
+                    <p>Com vento e corrente favoráveis, a bandeira real é içada e um único tiro é disparado. Ao grito de <strong>"Santiago!"</strong>, os navios avançam.</p>
+                    <p><strong>Táctica Inovadora:</strong> Dentro das águas calmas do porto, os portugueses empregam o "tiro à flor da água" - disparos rasantes que ricocheteiam sobre a superfície. Uma bordada da Santo Espírito afunda instantaneamente um navio inimigo.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>O Combate Decisivo</summary>
+                <div class="content">
+                    <h4>Abordagem da Nau Capitânia</h4>
+                    <p>A Santo Espírito aborda a nau de Mirocem. Soldados portugueses saltam para o convés e, antes dos navios estarem amarrados, já haviam tomado meio convés!</p>
+
+                    <h4>Bloqueio do Canal</h4>
+                    <p>João da Nova manobra a Flor do Mar para bloquear o canal de Diu. A massa compacta torna-se alvo ideal para a artilharia. A Flor do Mar dispara <strong>mais de 600 tiros</strong> durante a batalha.</p>
+
+                    <h4>Ataque aos Flancos</h4>
+                    <p>Galés e caravelas portuguesas atacam as galés turcas pelos flancos, onde seus canhões não podem ripostar.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>O Desfecho: Vitória ao Anoitecer</summary>
+                <div class="content">
+                    <p>Passo a passo, os portugueses dominam a maioria das naus. Caravelas posicionam-se entre navios e costa, matando guerreiros que tentam nadar para a margem.</p>
+                    <p><strong>O Último Navio:</strong> Uma grande nau muçulmana resiste. O seu casco reforçado é impenetrável. É necessário bombardeio contínuo de toda a frota para finalmente afundá-la ao anoitecer.</p>
+                    <div class="success-box"><strong>Vitória Total!</strong> A coligação muçulmana é completamente derrotada. Mirocem foge com apenas 22 sobreviventes.</div>
+                </div>
+            </details>
+
+            <h3>Consequências e Importância Histórica</h3>
+
+            <table>
+                <thead>
+                    <tr>
+                        <th>Aspecto</th>
+                        <th>Resultado</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Baixas Portuguesas</strong></td>
+                        <td>32 mortos, ~300 feridos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Baixas Muçulmanas</strong></td>
+                        <td>~4.000 mortos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Navios Capturados</strong></td>
+                        <td>3 galés, 3 naus, 600 peças de artilharia</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Indemnização</strong></td>
+                        <td>300.000 xerafins de ouro</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Domínio do Índico</strong></td>
+                        <td>Monopólio português até 1612 (103 anos)</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="success-box">
+                <h4>🏆 6ª Batalha Mais Importante da História</h4>
+                <p>O historiador William Weir, no livro <em>"50 Battles That Changed the World"</em>, classifica Diu como a <strong>6ª batalha mais importante</strong>, atrás apenas de Maratona, Rebelião Nika, Bunker Hill, Arbela e Hattin.</p>
+                <p style="margin-top: 1rem;"><em>"Quando o século XV começou, o Islão parecia pronto para dominar o mundo. Tal perspetiva afundou-se no Oceano Índico ao largo de Diu."</em> — William Weir</p>
+            </div>
+
+            <h3>Conquistas Após Diu</h3>
+            <p>A vitória permitiu que Portugal conquistasse rapidamente os principais portos do Índico:</p>
+
+            <div class="grid">
+                <div class="colony-card">
+                    <h3>Goa (1510)</h3>
+                    <p>Capital do Estado da Índia, centro administrativo do império oriental.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>Malaca (1511)</h3>
+                    <p>Controlo do estreito para as ilhas das especiarias.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>Ormuz (1515)</h3>
+                    <p>Golfo Pérsico, comércio com a Pérsia.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>Colombo (1518)</h3>
+                    <p>Ceilão (Sri Lanka), canela de alta qualidade.</p>
+                </div>
+            </div>
+
+            <div class="quote">
+                "Enquanto fores poderoso no mar, manterás a Índia como tua; e se não possuíres este poder, pouco te servirá uma fortaleza na costa."
+                <br><em>— D. Francisco de Almeida ao Rei D. Manuel I</em>
+            </div>
+
+            <h3>Destinos dos Protagonistas</h3>
+
+            <details>
+                <summary>D. Francisco de Almeida</summary>
+                <div class="content">
+                    <p>Após a vitória, entregou o governo a Afonso de Albuquerque em novembro de 1509 e partiu para Portugal. Ironicamente, não chegou ao destino: <strong>foi morto em dezembro</strong> numa escaramuça com hotentotes no Cabo da Boa Esperança, juntamente com outros 70 portugueses — mais do que morreram na Batalha de Diu.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>Mir Hocem (Mirocem)</summary>
+                <div class="content">
+                    <p>Sobreviveu e fugiu de Diu a cavalo. Regressou ao Cairo onde, anos mais tarde, foi encarregado de comandar uma nova frota contra os portugueses. Foi <strong>assassinado no Mar Vermelho</strong> pelo seu vice-almirante turco. O Sultanato Mameluco entrou em desagregação e foi conquistado pelos Otomanos em 1517.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>Fernão de Magalhães</summary>
+                <div class="content">
+                    <p>Curiosidade histórica: Fernão de Magalhães <strong>participou nesta batalha como soldado</strong>, anos antes de realizar a primeira circum-navegação do globo (1519-1522).</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- COLÓNIAS -->
+        <div id="colonies" class="card">
+            <h2>🌍 As Nove Principais Colónias Portuguesas</h2>
+
+            <details>
+                <summary>🇧🇷 Brasil (1500-1822) - A Joia da Coroa</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 322 anos</p>
+                    <p><strong>Descoberta:</strong> Pedro Álvares Cabral (1500)</p>
+                    <p><strong>Independência:</strong> 7 de setembro de 1822</p>
+                    <p><strong>População atual:</strong> 215 milhões</p>
+
+                    <h4>Ciclos Económicos</h4>
+                    <ul>
+                        <li><strong>Pau-brasil (séc. XVI):</strong> Primeira riqueza, corante vermelho</li>
+                        <li><strong>Açúcar (séc. XVI-XVII):</strong> Maior produtor mundial</li>
+                        <li><strong>Ouro (séc. XVII-XVIII):</strong> Minas Gerais financiou reconstrução de Lisboa</li>
+                        <li><strong>Café (séc. XIX):</strong> Maior produtor mundial</li>
+                    </ul>
+
+                    <div class="success-box">
+                        <strong>Único Caso na História:</strong> O Brasil tornou-se capital do império (1808-1821) quando a família real fugiu das invasões napoleónicas!
+                    </div>
+
+                    <h4>Legado Cultural</h4>
+                    <p><strong>Barroco Mineiro:</strong> Aleijadinho e Mestre Ataíde criaram obras-primas como a Igreja de São Francisco de Assis em Ouro Preto.</p>
+                    <p><strong>Língua:</strong> Maior país lusófono do mundo (215 milhões).</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🇦🇴 Angola (1571-1975) - Portal Atlântico</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 404 anos</p>
+                    <p><strong>Capital:</strong> Luanda (fundada em 1575)</p>
+                    <p><strong>Independência:</strong> 11 de novembro de 1975</p>
+
+                    <h4>Recursos Económicos</h4>
+                    <ul>
+                        <li><strong>Diamantes:</strong> 3º maior produtor africano</li>
+                        <li><strong>Petróleo:</strong> Principal fonte de energia para Portugal</li>
+                        <li><strong>Comércio de escravos:</strong> Principal mercado para o Brasil</li>
+                    </ul>
+
+                    <h4>Figuras Históricas</h4>
+                    <p><strong>Rainha Nzinga (1583-1663):</strong> Líder do Reino de Matamba que resistiu aos portugueses durante décadas, símbolo de resistência africana.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🇲🇿 Moçambique (1498-1975) - Porta do Índico</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 477 anos</p>
+                    <p><strong>Primeira capital:</strong> Ilha de Moçambique</p>
+                    <p><strong>Independência:</strong> 25 de junho de 1975</p>
+
+                    <h4>Importância Estratégica</h4>
+                    <p>Escala obrigatória na <strong>Carreira da Índia</strong> - rota Lisboa-Goa. As naus reabasteciam-se e reparavam durante a longa viagem.</p>
+
+                    <h4>Recursos Económicos</h4>
+                    <ul>
+                        <li><strong>Ouro de Sofala:</strong> Financiou expansão no Índico</li>
+                        <li><strong>Marfim:</strong> Comércio com Ásia e Europa</li>
+                        <li><strong>Especiarias locais:</strong> Redes comerciais globais</li>
+                    </ul>
+
+                    <h4>Património</h4>
+                    <p><strong>Fortaleza de São Sebastião (1558):</strong> Uma das mais antigas estruturas europeias no hemisfério sul.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🇨🇻 Cabo Verde (1462-1975) - Base Estratégica</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 513 anos</p>
+                    <p><strong>Descoberta:</strong> 1462 (desabitado)</p>
+                    <p><strong>Independência:</strong> 5 de julho de 1975</p>
+
+                    <div class="info-box">
+                        <strong>Colonização Ab Initio:</strong> Descoberto desabitado, criou sociedade crioula única que serviu de "laboratório" colonial.
+                    </div>
+
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><strong>Sal:</strong> Produção intensiva</li>
+                        <li><strong>Entreposto:</strong> Base logística para exploração africana</li>
+                    </ul>
+
+                    <p><strong>Cidade Velha:</strong> Primeira cidade europeia nos trópicos (UNESCO).</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🇬🇼 Guiné-Bissau (1446-1974) - A Primeira Fronteira</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 528 anos</p>
+                    <p><strong>Primeiro contacto:</strong> 1446</p>
+                    <p><strong>Independência:</strong> 10 de setembro de 1974</p>
+
+                    <div class="success-box">
+                        <strong>🏆 Recorde Absoluto:</strong> A colonização mais longa do império português - 528 anos!
+                    </div>
+
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><strong>Pimenta-da-guiné:</strong> Substituto da pimenta asiática</li>
+                        <li><strong>Feitorias:</strong> Rede comercial Senegal-Serra Leoa</li>
+                    </ul>
+
+                    <p><strong>Amílcar Cabral:</strong> Líder independentista que influenciou toda África.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🇸🇹 São Tomé e Príncipe (1486-1975) - Laboratório Tropical</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 489 anos</p>
+                    <p><strong>Descoberta:</strong> 1486 (desabitado)</p>
+                    <p><strong>Independência:</strong> 12 de julho de 1975</p>
+
+                    <div class="success-box">
+                        <strong>🏆 Maior Produtor Mundial de Cacau (1900):</strong> Um feito extraordinário para território tão pequeno!
+                    </div>
+
+                    <h4>"O Ouro de São Tomé"</h4>
+                    <ul>
+                        <li><strong>Cacau de excelência:</strong> Qualidade reconhecida mundialmente</li>
+                        <li><strong>Sistema das Roças:</strong> Modelo aplicado noutras colónias</li>
+                    </ul>
+
+                    <p>Serviu de "laboratório" para técnicas coloniais usadas no Brasil.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🇹🇱 Timor-Leste (1515-1975) - O Café Revolucionário</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 460 anos</p>
+                    <p><strong>Estabelecimento:</strong> 1515</p>
+                    <p><strong>Independência:</strong> 28 de novembro de 1975</p>
+
+                    <div class="success-box">
+                        <strong>🌱 O "Híbrido de Timor":</strong> Cruzamento natural entre arábica e robusta, resistente à ferrugem. Foi fundamental para o desenvolvimento de novas variedades de café em todo o mundo!
+                    </div>
+
+                    <h4>Contribuição Científica</h4>
+                    <p>O café de Timor revolucionou a agricultura mundial. Esta contribuição científica demonstra como as colónias portuguesas influenciaram desenvolvimentos globais.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🇮🇳 Estado da Índia (1510-1961) - Capital do Oriente</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 451 anos</p>
+                    <p><strong>Conquista:</strong> Afonso de Albuquerque (1510)</p>
+                    <p><strong>Anexação pela Índia:</strong> 19 de dezembro de 1961</p>
+
+                    <h4>Centro Administrativo</h4>
+                    <p>Goa foi capital do Estado da Índia, centro de um império que se estendia <strong>do Cabo da Boa Esperança ao Japão</strong>.</p>
+
+                    <h4>Comércio</h4>
+                    <ul>
+                        <li><strong>Especiarias:</strong> Pimenta, canela, cravo, noz-moscada</li>
+                        <li><strong>Comércio inter-asiático:</strong> Índia-China-Japão-Europa</li>
+                        <li><strong>Ormuz:</strong> Controlo do Golfo Pérsico</li>
+                    </ul>
+
+                    <div class="info-box">
+                        <strong>Casamentos Mistos:</strong> Política de Albuquerque criou comunidade eurasiática única.
+                    </div>
+
+                    <p><strong>UNESCO:</strong> Igrejas e conventos de Goa, arquitetura indo-portuguesa única.</p>
+                </div>
+            </details>
+
+            <details>
+                <summary>🇲🇴 Macau (1557-1999) - Ponte Entre Civilizações</summary>
+                <div class="content">
+                    <h4>Informações Básicas</h4>
+                    <p><strong>Período colonial:</strong> 442 anos</p>
+                    <p><strong>Estabelecimento:</strong> 1557</p>
+                    <p><strong>Devolução:</strong> 20 de dezembro de 1999</p>
+
+                    <div class="success-box">
+                        <strong>🏆 Última Joia do Império:</strong> Manteve-se portuguesa até 1999, marcando oficialmente o fim do império após 584 anos!
+                    </div>
+
+                    <h4>Comércio Triangular</h4>
+                    <p>Intermediária entre China, Japão e Europa. Aproveitou proibições chinesas ao comércio direto sino-japonês.</p>
+
+                    <h4>Recursos</h4>
+                    <ul>
+                        <li><strong>Sedas chinesas por prata japonesa:</strong> Lucros extraordinários</li>
+                        <li><strong>Chá:</strong> Exportação para Europa</li>
+                        <li><strong>Porcelanas:</strong> Comércio de luxo</li>
+                    </ul>
+
+                    <p><strong>Nagasaki (1571):</strong> Fundada por portugueses!</p>
+                    <p><strong>Ruínas de São Paulo:</strong> Património UNESCO, fusão luso-chinesa.</p>
+                </div>
+            </details>
+        </div>
+
+        <!-- ROTAS COMERCIAIS -->
+        <div id="trade" class="card">
+            <h2>🚢 Rotas Comerciais e Fortalezas</h2>
+
+            <h3>A Carreira da Índia</h3>
+            <p>A rota marítima mais importante do império, ligando <strong>Lisboa a Goa</strong>.</p>
+
+            <div class="info-box">
+                <strong>📏 Distância:</strong> ~24.000 km (ida e volta)<br>
+                <strong>⏱️ Duração:</strong> 6-8 meses (ida)<br>
+                <strong>🌊 Perigos:</strong> Tempestades, escorbuto, piratas
+            </div>
+
+            <h3>Principais Escalas</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Local</th>
+                        <th>Função</th>
+                        <th>Recursos</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Lisboa</strong></td>
+                        <td>Partida</td>
+                        <td>Organização de frotas</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Madeira</strong></td>
+                        <td>Primeira escala</td>
+                        <td>Água, vinho, alimentos</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cabo Verde</strong></td>
+                        <td>Reabastecimento</td>
+                        <td>Água, sal, reparações</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Cabo Boa Esperança</strong></td>
+                        <td>Passagem crítica</td>
+                        <td>Navegação perigosa</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Moçambique</strong></td>
+                        <td>Escala obrigatória</td>
+                        <td>Reparações, água, comida</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Goa</strong></td>
+                        <td>Destino</td>
+                        <td>Especiarias</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>As Especiarias: O "Ouro" do Oriente</h3>
+            <div class="grid">
+                <div class="colony-card">
+                    <h3>🌶️ Pimenta</h3>
+                    <p><strong>Origem:</strong> Malabar (Índia)</p>
+                    <p>Mais valiosa que ouro em peso!</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🍂 Canela</h3>
+                    <p><strong>Origem:</strong> Ceilão</p>
+                    <p>Extremamente cara e procurada</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🌰 Noz-moscada</h3>
+                    <p><strong>Origem:</strong> Molucas</p>
+                    <p>Monopólio português</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🌺 Cravo</h3>
+                    <p><strong>Origem:</strong> Molucas</p>
+                    <p>Peso em ouro</p>
+                </div>
+            </div>
+
+            <h3>Rede de Fortalezas</h3>
+
+            <details>
+                <summary>África Atlântica</summary>
+                <div class="content">
+                    <ul>
+                        <li><strong>Ceuta (1415)</strong> - Primeira conquista</li>
+                        <li><strong>Arguim (1445)</strong> - Mauritânia</li>
+                        <li><strong>São Jorge da Mina (1482)</strong> - Gana, ouro</li>
+                        <li><strong>Luanda (1575)</strong> - Angola</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details>
+                <summary>África Oriental e Índico</summary>
+                <div class="content">
+                    <ul>
+                        <li><strong>Sofala (1505)</strong> - Moçambique, ouro</li>
+                        <li><strong>Ilha de Moçambique (1507)</strong> - Escala Carreira da Índia</li>
+                        <li><strong>Mombaça (1593)</strong> - Quénia, Fort Jesus</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details>
+                <summary>Península Arábica e Golfo Pérsico</summary>
+                <div class="content">
+                    <ul>
+                        <li><strong>Mascate (1507)</strong> - Omã</li>
+                        <li><strong>Ormuz (1515)</strong> - Irão, Golfo Pérsico</li>
+                        <li><strong>Bahrein (1521)</strong> - Estratégico</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details>
+                <summary>Índia e Ceilão</summary>
+                <div class="content">
+                    <ul>
+                        <li><strong>Cochim (1503)</strong> - Primeira fortaleza na Índia</li>
+                        <li><strong>Goa (1510)</strong> - Capital do Estado da Índia</li>
+                        <li><strong>Diu (1535)</strong> - Gujarat</li>
+                        <li><strong>Damão (1559)</strong> - Gujarat</li>
+                        <li><strong>Colombo (1518)</strong> - Sri Lanka, canela</li>
+                    </ul>
+                </div>
+            </details>
+
+            <details>
+                <summary>Sudeste Asiático e Extremo Oriente</summary>
+                <div class="content">
+                    <ul>
+                        <li><strong>Malaca (1511)</strong> - Malásia, estreito estratégico</li>
+                        <li><strong>Ternate (1522)</strong> - Molucas, especiarias</li>
+                        <li><strong>Macau (1557)</strong> - China</li>
+                        <li><strong>Nagasaki (1571)</strong> - Japão, fundada por portugueses</li>
+                        <li><strong>Timor (1515)</strong> - Timor-Leste</li>
+                    </ul>
+                </div>
+            </details>
+
+            <h3>Lucros do Comércio</h3>
+            <div class="success-box">
+                <p><strong>💰 Primeira década séc. XVI:</strong> 1 milhão de cruzados/ano</p>
+                <p><strong>💰 Dez anos depois:</strong> 3 milhões de cruzados/ano</p>
+                <p><strong>📈 Lucro para a Coroa:</strong> ~90%</p>
+            </div>
+        </div>
+
+        <!-- LEGADO -->
+        <div id="legacy" class="card">
+            <h2>🌐 Legado e Lusofonia Contemporânea</h2>
+
+            <h3>Comunidade dos Países de Língua Portuguesa (CPLP)</h3>
+            <div class="info-box">
+                <strong>📅 Fundação:</strong> 17 de julho de 1996<br>
+                <strong>🌍 Membros:</strong> 9 países<br>
+                <strong>👥 População:</strong> 280+ milhões<br>
+                <strong>💬 Língua:</strong> 5ª mais falada do mundo
+            </div>
+
+            <h3>Países Membros</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>País</th>
+                        <th>População</th>
+                        <th>Continente</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>🇵🇹 <strong>Portugal</strong></td>
+                        <td>10,3 milhões</td>
+                        <td>Europa</td>
+                    </tr>
+                    <tr>
+                        <td>🇧🇷 <strong>Brasil</strong></td>
+                        <td>215 milhões</td>
+                        <td>América do Sul</td>
+                    </tr>
+                    <tr>
+                        <td>🇦🇴 <strong>Angola</strong></td>
+                        <td>35 milhões</td>
+                        <td>África</td>
+                    </tr>
+                    <tr>
+                        <td>🇲🇿 <strong>Moçambique</strong></td>
+                        <td>32 milhões</td>
+                        <td>África</td>
+                    </tr>
+                    <tr>
+                        <td>🇨🇻 <strong>Cabo Verde</strong></td>
+                        <td>600.000</td>
+                        <td>África</td>
+                    </tr>
+                    <tr>
+                        <td>🇬🇼 <strong>Guiné-Bissau</strong></td>
+                        <td>2 milhões</td>
+                        <td>África</td>
+                    </tr>
+                    <tr>
+                        <td>🇸🇹 <strong>São Tomé e Príncipe</strong></td>
+                        <td>220.000</td>
+                        <td>África</td>
+                    </tr>
+                    <tr>
+                        <td>🇹🇱 <strong>Timor-Leste</strong></td>
+                        <td>1,3 milhões</td>
+                        <td>Ásia</td>
+                    </tr>
+                    <tr>
+                        <td>🇬🇶 <strong>Guiné Equatorial</strong></td>
+                        <td>1,5 milhões</td>
+                        <td>África</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3>Legado Cultural</h3>
+            <div class="grid">
+                <div class="colony-card">
+                    <h3>📚 Língua</h3>
+                    <p>280 milhões de falantes em 4 continentes. 5ª língua mais falada do mundo.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🏛️ Arquitetura</h3>
+                    <p>Barroco brasileiro, azulejos, vários sítios UNESCO.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🍽️ Gastronomia</h3>
+                    <p>Bacalhau, tempura, pastéis de nata, feijoada.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>🎵 Música</h3>
+                    <p>Fado, samba, morna cabo-verdiana.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>✝️ Religião</h3>
+                    <p>Cristianismo católico e sincretismo religioso.</p>
+                </div>
+                <div class="colony-card">
+                    <h3>📖 Literatura</h3>
+                    <p>Os Lusíadas, literatura brasileira e africana lusófona.</p>
+                </div>
+            </div>
+
+            <h3>Património Mundial UNESCO (seleção)</h3>
+            <ul>
+                <li><strong>Brasil:</strong> Ouro Preto, Salvador, Olinda, Santuário Bom Jesus</li>
+                <li><strong>África:</strong> Cidade Velha (Cabo Verde), Ilha de Moçambique</li>
+                <li><strong>Ásia:</strong> Igrejas de Goa, Centro Histórico de Macau</li>
+            </ul>
+
+            <div class="success-box">
+                <h4>Transformação das Relações</h4>
+                <p>A herança do império na CPLP demonstra que os laços históricos evoluíram para cooperação baseada no <strong>respeito mútuo e partilha cultural</strong>.</p>
+                <p style="margin-top: 1rem;">Esta transformação representa um modelo único de como o legado histórico pode ser reinterpretado construtivamente.</p>
+            </div>
+
+            <h3>Números da Lusofonia</h3>
+            <table>
+                <thead>
+                    <tr>
+                        <th>Indicador</th>
+                        <th>Valor</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td><strong>Falantes nativos</strong></td>
+                        <td>~260 milhões</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Total falantes</strong></td>
+                        <td>~280 milhões</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Países oficiais</strong></td>
+                        <td>9 (CPLP)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Continentes</strong></td>
+                        <td>4 (Europa, África, Ásia, América)</td>
+                    </tr>
+                    <tr>
+                        <td><strong>PIB combinado</strong></td>
+                        <td>~2,6 trilhões USD</td>
+                    </tr>
+                    <tr>
+                        <td><strong>Área territorial</strong></td>
+                        <td>~10,7 milhões km²</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <div class="quote">
+                O Império Português criou a primeira rede verdadeiramente global da história, conectando civilizações e continentes através de uma complexa teia de relações comerciais, culturais e políticas. A longevidade excecional deste império – 584 anos desde Ceuta até Macau – demonstra a capacidade portuguesa de adaptação a diferentes contextos geográficos e culturais.
+            </div>
+
+            <p style="margin-top: 2rem; text-align: center; font-size: 1.3rem; font-weight: bold; color: #8B0000;">
+                De Ceuta a Macau, de 1415 a 1999:<br>Seis séculos que moldaram o mundo.
+            </p>
+        </div>
+    </div>
+
+    <footer>
+        <p><strong>O Império Português: Uma Aplicação Interativa sobre Seis Séculos de História</strong></p>
+        <p>1415 - 1999 | Do primeiro império verdadeiramente global à lusofonia contemporânea</p>
+        <p style="margin-top: 1rem; opacity: 0.8;">© 2026 - Aplicação educativa baseada em investigação histórica</p>
+    </footer>
+</body>
+</html>
